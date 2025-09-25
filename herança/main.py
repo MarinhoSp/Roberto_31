@@ -1,0 +1,21 @@
+from gato import Gato
+from cachorro import Cachorro
+from mestico import Mestico
+print("\nAnimal 1\n")
+animal_1 = Cachorro("Zoy", "Shih tzu", "Femenino", "Mamifero")
+print(animal_1.nome)
+print(animal_1.genero)
+print(animal_1.raca)
+print(animal_1.mama)
+print("\nAnimal 2\n")
+animal_2 = Gato ("Marrie", "Escama de tartaruga", "Femenino", "Mamifero")
+print(animal_2.nome)
+print(animal_2.genero)
+print(animal_2.raca)
+print(animal_2.mama)
+print("\nAnimal 3\n")
+animal_3 = Mestico ("Camily", "Cachoto", "Masculino", "Mamifero")
+print(animal_3.nome)
+print(animal_3.genero)
+print(animal_3.raca)
+print(animal_3.mama)
